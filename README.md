@@ -1,5 +1,5 @@
-Hi, I'm Christopher 👋  
-Computer Science student interested in game development and mobile apps.
+Hi, I'm Christopher! 
+Computer Science student interested in game development.
 
 🎮 Game Development Projects:
 - Space Invaders  
